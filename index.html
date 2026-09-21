@@ -669,7 +669,7 @@ img { max-width: 100%; }
             </div>
             <div class="mini-stats">
               <div class="stat-card glass reveal">
-                <span class="stat-number" data-target="6">0</span>
+                <span class="stat-number" data-target="7">0</span>
                 <span class="stat-label">Featured Projects</span>
               </div>
               <div class="stat-card glass reveal">
@@ -822,6 +822,33 @@ img { max-width: 100%; }
 
     <!-- TOP 3 FEATURED -->
     <div class="projects-grid">
+
+      <article class="project-card glass reveal expandable-card" data-category="ml data" data-expanded="false" style="border-color: rgba(232,184,75,0.25);">
+        <div class="card-preview">
+          <div class="project-top">
+            <span class="project-tag">Data Engineering · Anomaly Detection</span>
+            <span class="project-date">Sep 2026 – Present</span>
+          </div>
+          <h3>Financial Transaction Anomaly Detection (AML)</h3>
+          <p class="preview-text">Anomaly detection pipeline over 6.36M mobile-money transactions, comparing statistical, machine-learning, and rule-based approaches to AML typology detection on the same data.</p>
+          <button class="expand-btn" aria-label="View project details">
+            <span class="expand-label">Details</span>
+            <span class="expand-icon">↓</span>
+          </button>
+        </div>
+        <div class="card-details">
+          <ul>
+            <li>Built an Apache Spark (PySpark) pipeline with schema-enforced ingestion, a written data contract, and an append-only lineage log across bronze/silver/gold layers</li>
+            <li>Diagnosed that per-sender velocity features carry no signal (6.34M of 6.35M sender IDs appear once) and redirected feature engineering to recipient-side aggregation and balance-consistency signals</li>
+            <li>Compared Mahalanobis-distance scoring against Isolation Forest, evaluated both with and without the dominant feature, since that feature is close to a label leak in this dataset</li>
+            <li>Layered a rule-based AML typology score on top, plus a LangGraph alert layer that retrieves matching typology definitions and composes a grounded explanation per flagged transaction</li>
+          </ul>
+          <div style="margin-top:1rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
+            <a href="https://aml-anomaly-detection.streamlit.app/" target="_blank" class="btn btn-primary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">Live Demo</a>
+            <a href="https://github.com/BSriVaishnavi/financial-transaction-anomaly-detection" target="_blank" class="btn btn-secondary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">GitHub</a>
+          </div>
+        </div>
+      </article>
 
       <article class="project-card glass reveal expandable-card" data-category="ml" data-expanded="false" style="border-color: rgba(119,230,255,0.25);">
         <div class="card-preview">
