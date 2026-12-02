@@ -641,6 +641,7 @@ img { max-width: 100%; }
         </button>
         <nav class="nav" id="siteNav">
           <a href="#about">About</a>
+          <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
           <a href="#skills">Skills</a>
           <a href="#education">Education</a>
@@ -710,7 +711,7 @@ img { max-width: 100%; }
           </div>
           <div class="expandable-card glass reveal" data-expanded="false">
             <div class="card-preview">
-              <p class="preview-text">Focused on machine learning, analytics, experimentation, and software engineering — connecting technical depth with real-world impact.</p>
+              <p class="preview-text">Focused on machine learning, analytics, experimentation, and software engineering, connecting technical depth with real-world impact.</p>
               <button class="expand-btn" aria-label="Read more about me">
                 <span class="expand-label">Read more</span>
                 <span class="expand-icon">↓</span>
@@ -718,276 +719,303 @@ img { max-width: 100%; }
             </div>
             <div class="card-details">
               <p>Particularly drawn to retrieval pipelines, forecasting systems, experimentation dashboards, and multi-user web applications.</p>
-              <p>Clarity, performance, and usability remain central across every stage — from data analysis in Python and SQL to model development and backend API design. The goal is to build systems that are practical, thoughtful, and genuinely useful.</p>
+              <p>Clarity, performance, and usability remain central across every stage, from data analysis in Python and SQL to model development and backend API design. The goal is to build systems that are practical, thoughtful, and genuinely useful.</p>
             </div>
           </div>
         </div>
       </section>
 
+      <!-- EXPERIENCE -->
       <section class="section" id="experience">
-  <div class="container two-col">
-    <div class="section-heading reveal">
-      <p class="eyebrow">Experience</p>
-      <h2>Where I've worked.</h2>
-    </div>
+        <div class="container two-col">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Experience</p>
+            <h2>Where I've worked.</h2>
+          </div>
 
-    <div class="experience-stack">
+          <div class="experience-stack">
 
-    <div class="glass expandable-card reveal" data-expanded="false">
-      <div class="card-preview">
-        <div class="project-top">
-          <span class="project-tag">Research Assistant</span>
-          <span class="project-date">Sept 2023 – Dec 2024</span>
+            <div class="glass expandable-card reveal" data-expanded="false">
+              <div class="card-preview">
+                <div class="project-top">
+                  <span class="project-tag">AI Engineer (Research)</span>
+                  <span class="project-date">Oct 2026 – Present</span>
+                </div>
+                <h3>ACIS Lab, University of Florida</h3>
+                <p class="preview-text">Developing an A2A-compatible iNaturalist agent for iChatBio, a public platform, giving users natural-language access to biodiversity observations, species records, and photographs.</p>
+                <button class="expand-btn" aria-label="See details">
+                  <span class="expand-label">Details</span>
+                  <span class="expand-icon">↓</span>
+                </button>
+              </div>
+              <div class="card-details">
+                <ul>
+                  <li>Engineering LLM-powered tool-calling workflows with LangChain and LangGraph, using Instructor and Pydantic validation to turn plain-language research queries into reliable API calls</li>
+                  <li>Pull request reviewed by the lab's PhD mentor, merged, and deployed to the live platform</li>
+                  <li>Built 80+ automated pytest tests, including real-LLM evaluations</li>
+                </ul>
+                <p><strong>Tech stack:</strong> Python, LangChain, LangGraph, Pydantic, Instructor, A2A Protocol, REST APIs, iNaturalist API, pytest, Git</p>
+                <div style="margin-top:1rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
+                  <a href="https://chat.acis.ufl.edu/" target="_blank" rel="noreferrer" class="btn btn-primary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">Live Platform</a>
+                  <a href="https://github.com/acislab/ichatbio-inaturalist-agent" target="_blank" rel="noreferrer" class="btn btn-secondary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">GitHub</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass expandable-card reveal" data-expanded="false">
+              <div class="card-preview">
+                <div class="project-top">
+                  <span class="project-tag">Research Assistant</span>
+                  <span class="project-date">Sept 2023 – Dec 2024</span>
+                </div>
+                <h3>Mahindra University</h3>
+                <p class="preview-text">Air Temperature Prediction from Satellite Data, a multi-model forecasting framework using 8+ years of MODIS satellite data for major aviation hubs.</p>
+                <button class="expand-btn" aria-label="See details">
+                  <span class="expand-label">Details</span>
+                  <span class="expand-icon">↓</span>
+                </button>
+              </div>
+              <div class="card-details">
+                <ul>
+                  <li>Developed a data and trend analysis framework (XGBoost, LSTM, Random Forest, SARIMA) forecasting air temperatures for major aviation hubs from 8+ years of MODIS satellite data</li>
+                  <li>Achieved 2.1°C RMSE, a 39% error reduction over baseline models</li>
+                  <li>Engineered 10+ temporal features including rolling statistics, seasonal decomposition, and lag variables</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="glass expandable-card reveal" data-expanded="false">
+              <div class="card-preview">
+                <div class="project-top">
+                  <span class="project-tag">Summer Internship</span>
+                  <span class="project-date">May 2024 – Jul 2024</span>
+                </div>
+                <h3>Computational Finance Application, University of Florida, CISE</h3>
+                <p class="preview-text">Correlation-based pattern recognition over equities price data, powering a rules-based trading strategy.</p>
+                <button class="expand-btn" aria-label="See details">
+                  <span class="expand-label">Details</span>
+                  <span class="expand-icon">↓</span>
+                </button>
+              </div>
+              <div class="card-details">
+                <ul>
+                  <li>Built a correlation-based pattern recognition system matching equities price data to reference K-waves to drive a rules-based trading strategy</li>
+                  <li>Optimized strategy parameters, improving trading profitability over the baseline</li>
+                  <li>Evaluated performance through transaction-level profitability analysis and runtime benchmarking</li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
         </div>
-        <h3>Mahindra University</h3>
-        <p class="preview-text">Air Temperature Prediction from Satellite Data — multi-model forecasting framework using 8+ years of MODIS satellite data for major aviation hubs.</p>
-        <button class="expand-btn" aria-label="See details">
-          <span class="expand-label">Details</span>
-          <span class="expand-icon">↓</span>
-        </button>
-      </div>
-      <div class="card-details">
-        <ul>
-          <li>Developed a data and trend analysis framework (XGBoost, LSTM, Random Forest, SARIMA) forecasting air temperatures for major aviation hubs from 8+ years of MODIS satellite data</li>
-          <li>Achieved 2.1°C RMSE — 39% error reduction over baseline models</li>
-          <li>Engineered 10+ temporal features including rolling statistics, seasonal decomposition, and lag variables</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="glass expandable-card reveal" data-expanded="false">
-      <div class="card-preview">
-        <div class="project-top">
-          <span class="project-tag">Summer Internship</span>
-          <span class="project-date">May 2024 – Jul 2024</span>
-        </div>
-        <h3>Computational Finance Application — University of Florida, CISE</h3>
-        <p class="preview-text">Correlation-based pattern recognition over equities price data, powering a rules-based trading strategy.</p>
-        <button class="expand-btn" aria-label="See details">
-          <span class="expand-label">Details</span>
-          <span class="expand-icon">↓</span>
-        </button>
-      </div>
-      <div class="card-details">
-        <ul>
-          <li>Built a correlation-based pattern recognition system matching equities price data to reference K-waves to drive a rules-based trading strategy</li>
-          <li>Optimized strategy parameters, improving trading profitability over the baseline</li>
-          <li>Evaluated performance through transaction-level profitability analysis and runtime benchmarking</li>
-        </ul>
-      </div>
-    </div>
-
-    </div>
-
-  </div>
-</section>
+      </section>
 
       <!-- PROJECTS -->
       <section class="section" id="projects">
-  <div class="container">
-    <div class="section-header reveal">
-      <div>
-        <p class="eyebrow">Selected Work</p>
-        <h2>Projects</h2>
-      </div>
-      <div class="project-filters">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="ml">ML / AI</button>
-        <button class="filter-btn" data-filter="data">Data</button>
-        <button class="filter-btn" data-filter="web">Software</button>
-      </div>
-    </div>
-
-    <!-- TOP 3 FEATURED -->
-    <div class="projects-grid">
-
-      <article class="project-card glass reveal expandable-card" data-category="ml data" data-expanded="false" style="border-color: rgba(232,184,75,0.25);">
-        <div class="card-preview">
-          <div class="project-top">
-            <span class="project-tag">Data Engineering · Anomaly Detection</span>
-            <span class="project-date">Sep 2026 – Present</span>
-          </div>
-          <h3>Financial Transaction Anomaly Detection (AML)</h3>
-          <p class="preview-text">Anomaly detection pipeline over 6.36M mobile-money transactions, comparing statistical, machine-learning, and rule-based approaches to AML typology detection on the same data.</p>
-          <button class="expand-btn" aria-label="View project details">
-            <span class="expand-label">Details</span>
-            <span class="expand-icon">↓</span>
-          </button>
-        </div>
-        <div class="card-details">
-          <ul>
-            <li>Built an Apache Spark (PySpark) pipeline with schema-enforced ingestion, a written data contract, and an append-only lineage log across bronze/silver/gold layers</li>
-            <li>Diagnosed that per-sender velocity features carry no signal (6.34M of 6.35M sender IDs appear once) and redirected feature engineering to recipient-side aggregation and balance-consistency signals</li>
-            <li>Compared Mahalanobis-distance scoring against Isolation Forest, evaluated both with and without the dominant feature, since that feature is close to a label leak in this dataset</li>
-            <li>Layered a rule-based AML typology score on top, plus a LangGraph alert layer that retrieves matching typology definitions and composes a grounded explanation per flagged transaction</li>
-          </ul>
-          <div style="margin-top:1rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
-            <a href="https://aml-anomaly-detection.streamlit.app/" target="_blank" class="btn btn-primary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">Live Demo</a>
-            <a href="https://github.com/BSriVaishnavi/financial-transaction-anomaly-detection" target="_blank" class="btn btn-secondary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">GitHub</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card glass reveal expandable-card" data-category="ml" data-expanded="false" style="border-color: rgba(119,230,255,0.25);">
-        <div class="card-preview">
-          <div class="project-top">
-            <span class="project-tag">ML Engineering</span>
-            <span class="project-date">May 2026 – Jun 2026</span>
-          </div>
-          <h3>Session-Aware Music Recommender</h3>
-          <p class="preview-text">Mood trajectory-aware recommendation system over 1.87M real Last.fm scrobbles, modeling how listening sessions evolve emotionally over time.</p>
-          <button class="expand-btn" aria-label="View project details">
-            <span class="expand-label">Details</span>
-            <span class="expand-icon">↓</span>
-          </button>
-        </div>
-        <div class="card-details">
-          <ul>
-            <li>Clustered 164K sessions into 8 mood archetypes; trained PyTorch GRU achieving 49.9% trajectory accuracy (4× random baseline)</li>
-            <li>LightGBM ranker achieving AUC 0.90 on 4.2M session-track pairs; novel Mood Coherence Score 0.864 vs 0.850 baseline</li>
-            <li>Deployed FastAPI + Streamlit "DJ Mode" at ~25ms response time on HuggingFace</li>
-          </ul>
-          <div style="margin-top:1rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
-            <a href="https://bsrivaishnavi-session-aware-recommender.hf.space" target="_blank" class="btn btn-primary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">Live Demo</a>
-            <a href="https://github.com/BSriVaishnavi/session-aware-recommender" target="_blank" class="btn btn-secondary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">GitHub</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card glass reveal expandable-card" data-category="ml data" data-expanded="false" style="border-color: rgba(102,126,234,0.25);">
-        <div class="card-preview">
-          <div class="project-top">
-            <span class="project-tag">A/B Testing · Causal Inference</span>
-            <span class="project-date">Apr 2026 – May 2026</span>
-          </div>
-          <h3>Causal Marketplace A/B Platform</h3>
-          <p class="preview-text">Full-stack A/B experimentation platform on a simulated fashion-electronics marketplace, demonstrating where naive A/B testing fails under seasonal confounding and applying causal inference to recover true treatment effects.</p>
-          <button class="expand-btn" aria-label="View project details">
-            <span class="expand-label">Details</span>
-            <span class="expand-icon">↓</span>
-          </button>
-        </div>
-        <div class="card-details">
-          <ul>
-            <li>Simulated 10K users, 800 products, and 200K interactions with seasonal confounding — naive A/B testing falsely concluded control won, missing <strong>$15,657 in estimated revenue</strong></li>
-            <li>Applied Difference-in-Differences (+1.37pp causal lift) and Synthetic Control (peak lift +2.96pp in December) — decision flipped from "kill variant" to "ship it"</li>
-            <li>Deployed FastAPI recommendation engine + 5-page interactive Streamlit dashboard visualizing A/B vs DiD vs Synthetic Control</li>
-          </ul>
-          <div style="margin-top:1rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
-            <a href="https://causal-marketplace.streamlit.app/" target="_blank" class="btn btn-primary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">Live Demo</a>
-            <a href="https://github.com/BSriVaishnavi/causal-marketplace" target="_blank" class="btn btn-secondary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">GitHub</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card glass reveal expandable-card" data-category="ml" data-expanded="false" style="border-color: rgba(29,158,117,0.25);">
-        <div class="card-preview">
-          <div class="project-top">
-            <span class="project-tag">NLP · Biodiversity Informatics</span>
-            <span class="project-date">Apr 2026 – May 2026</span>
-          </div>
-          <h3>Florida Biodiversity NER Pipeline</h3>
-          <p class="preview-text">End-to-end Named Entity Recognition pipeline over 29,981 real iNaturalist citizen science observations, extracting species, behaviors, and habitats from informal naturalist field notes.</p>
-          <button class="expand-btn" aria-label="View project details">
-            <span class="expand-label">Details</span>
-            <span class="expand-icon">↓</span>
-          </button>
-        </div>
-        <div class="card-details">
-          <ul>
-            <li>Constructed a 300-sentence gold-standard annotation dataset (Cohen's Kappa = 0.8855); BioBERT (F1 = 0.7723) outperformed bert-base-cased (F1 = 0.7632), confirming scientific pre-training improves biological NER</li>
-            <li>Rule-based baseline achieved F1 = 0.959, extracting 100,950 entities and 57,299 structured species-behavior-habitat triplets from 35,015 sentences</li>
-            <li>Deployed interactive Streamlit query interface enabling real-time biodiversity exploration — no code required</li>
-          </ul>
-          <div style="margin-top:1rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
-            <a href="https://florida-biodiversity-ner-bsrivaishnavi.streamlit.app" target="_blank" class="btn btn-primary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">Live Demo</a>
-            <a href="https://github.com/BSriVaishnavi/Florida-Biodiversity-NER" target="_blank" class="btn btn-secondary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">GitHub</a>
-          </div>
-        </div>
-      </article>
-
-    </div>
-
-    <!-- MORE PROJECTS -->
-    <div class="more-projects-toggle reveal">
-      <button class="more-projects-btn" id="moreProjectsBtn" aria-expanded="false">
-        <span>More Projects</span>
-        <span class="expand-icon">↓</span>
-      </button>
-    </div>
-
-    <div class="more-projects-drawer" id="moreProjectsDrawer">
-      <div class="projects-grid" style="margin-top: 1.5rem;">
-
-        <article class="project-card glass expandable-card" data-category="web" data-expanded="false">
-          <div class="card-preview">
-            <div class="project-top">
-              <span class="project-tag">Software Engineering</span>
-              <span class="project-date">Jan–Apr 2025</span>
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <p class="eyebrow">Selected Work</p>
+              <h2>Projects</h2>
             </div>
-            <h3>The Grid – Collaborative Platform</h3>
-            <p class="preview-text">Backend services, authentication workflows, and REST APIs using Go, GoSwagger, and SQL for a multi-user collaboration platform.</p>
-            <button class="expand-btn" aria-label="View project details">
-              <span class="expand-label">Details</span>
+            <div class="project-filters">
+              <button class="filter-btn active" data-filter="all">All</button>
+              <button class="filter-btn" data-filter="ml">ML / AI</button>
+              <button class="filter-btn" data-filter="data">Data</button>
+              <button class="filter-btn" data-filter="web">Software</button>
+            </div>
+          </div>
+
+          <!-- TOP 4 FEATURED -->
+          <div class="projects-grid">
+
+            <article class="project-card glass reveal expandable-card" data-category="ml data" data-expanded="false" style="border-color: rgba(232,184,75,0.25);">
+              <div class="card-preview">
+                <div class="project-top">
+                  <span class="project-tag">Data Engineering · Anomaly Detection</span>
+                  <span class="project-date">Sep 2026 – Present</span>
+                </div>
+                <h3>Financial Transaction Anomaly Detection (AML)</h3>
+                <p class="preview-text">Anomaly detection pipeline over 6.36M mobile-money transactions, comparing statistical, machine-learning, and rule-based approaches to AML typology detection on the same data.</p>
+                <button class="expand-btn" aria-label="View project details">
+                  <span class="expand-label">Details</span>
+                  <span class="expand-icon">↓</span>
+                </button>
+              </div>
+              <div class="card-details">
+                <ul>
+                  <li>Built an Apache Spark (PySpark) pipeline with schema-enforced ingestion, a written data contract, and an append-only lineage log across bronze/silver/gold layers</li>
+                  <li>Diagnosed that per-sender velocity features carry no signal (6.34M of 6.35M sender IDs appear once) and redirected feature engineering to recipient-side aggregation and balance-consistency signals</li>
+                  <li>Compared Mahalanobis-distance scoring against Isolation Forest, evaluated both with and without the dominant feature, since that feature is close to a label leak in this dataset</li>
+                  <li>Layered a rule-based AML typology score on top, plus a LangGraph alert layer that retrieves matching typology definitions and composes a grounded explanation per flagged transaction</li>
+                </ul>
+                <div style="margin-top:1rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
+                  <a href="https://aml-anomaly-detection.streamlit.app/" target="_blank" class="btn btn-primary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">Live Demo</a>
+                  <a href="https://github.com/BSriVaishnavi/financial-transaction-anomaly-detection" target="_blank" class="btn btn-secondary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass reveal expandable-card" data-category="ml" data-expanded="false" style="border-color: rgba(119,230,255,0.25);">
+              <div class="card-preview">
+                <div class="project-top">
+                  <span class="project-tag">ML Engineering</span>
+                  <span class="project-date">May 2026 – Jun 2026</span>
+                </div>
+                <h3>Session-Aware Music Recommender</h3>
+                <p class="preview-text">Mood trajectory-aware recommendation system over 1.87M real Last.fm scrobbles, modeling how listening sessions evolve emotionally over time.</p>
+                <button class="expand-btn" aria-label="View project details">
+                  <span class="expand-label">Details</span>
+                  <span class="expand-icon">↓</span>
+                </button>
+              </div>
+              <div class="card-details">
+                <ul>
+                  <li>Clustered 164K sessions into 8 mood archetypes; trained PyTorch GRU achieving 49.9% trajectory accuracy (4× random baseline)</li>
+                  <li>LightGBM ranker achieving AUC 0.90 on 4.2M session-track pairs; novel Mood Coherence Score 0.864 vs 0.850 baseline</li>
+                  <li>Deployed FastAPI + Streamlit "DJ Mode" at ~25ms response time on HuggingFace</li>
+                </ul>
+                <div style="margin-top:1rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
+                  <a href="https://bsrivaishnavi-session-aware-recommender.hf.space" target="_blank" class="btn btn-primary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">Live Demo</a>
+                  <a href="https://github.com/BSriVaishnavi/session-aware-recommender" target="_blank" class="btn btn-secondary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass reveal expandable-card" data-category="ml data" data-expanded="false" style="border-color: rgba(102,126,234,0.25);">
+              <div class="card-preview">
+                <div class="project-top">
+                  <span class="project-tag">A/B Testing · Causal Inference</span>
+                  <span class="project-date">Apr 2026 – May 2026</span>
+                </div>
+                <h3>Causal Marketplace A/B Platform</h3>
+                <p class="preview-text">Full-stack A/B experimentation platform on a simulated fashion-electronics marketplace, demonstrating where naive A/B testing fails under seasonal confounding and applying causal inference to recover true treatment effects.</p>
+                <button class="expand-btn" aria-label="View project details">
+                  <span class="expand-label">Details</span>
+                  <span class="expand-icon">↓</span>
+                </button>
+              </div>
+              <div class="card-details">
+                <ul>
+                  <li>Simulated 10K users, 800 products, and 200K interactions with seasonal confounding, and naive A/B testing falsely concluded control won, missing <strong>$15,657 in estimated revenue</strong></li>
+                  <li>Applied Difference-in-Differences (+1.37pp causal lift) and Synthetic Control (peak lift +2.96pp in December), so the decision flipped from "kill variant" to "ship it"</li>
+                  <li>Deployed FastAPI recommendation engine + 5-page interactive Streamlit dashboard visualizing A/B vs DiD vs Synthetic Control</li>
+                </ul>
+                <div style="margin-top:1rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
+                  <a href="https://causal-marketplace.streamlit.app/" target="_blank" class="btn btn-primary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">Live Demo</a>
+                  <a href="https://github.com/BSriVaishnavi/causal-marketplace" target="_blank" class="btn btn-secondary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass reveal expandable-card" data-category="ml" data-expanded="false" style="border-color: rgba(29,158,117,0.25);">
+              <div class="card-preview">
+                <div class="project-top">
+                  <span class="project-tag">NLP · Biodiversity Informatics</span>
+                  <span class="project-date">Apr 2026 – May 2026</span>
+                </div>
+                <h3>Florida Biodiversity NER Pipeline</h3>
+                <p class="preview-text">End-to-end Named Entity Recognition pipeline over 29,981 real iNaturalist citizen science observations, extracting species, behaviors, and habitats from informal naturalist field notes.</p>
+                <button class="expand-btn" aria-label="View project details">
+                  <span class="expand-label">Details</span>
+                  <span class="expand-icon">↓</span>
+                </button>
+              </div>
+              <div class="card-details">
+                <ul>
+                  <li>Constructed a 300-sentence gold-standard annotation dataset (Cohen's Kappa = 0.8855); BioBERT (F1 = 0.7723) outperformed bert-base-cased (F1 = 0.7632), confirming scientific pre-training improves biological NER</li>
+                  <li>Rule-based baseline achieved F1 = 0.959, extracting 100,950 entities and 57,299 structured species-behavior-habitat triplets from 35,015 sentences</li>
+                  <li>Deployed interactive Streamlit query interface enabling real-time biodiversity exploration, no code required</li>
+                </ul>
+                <div style="margin-top:1rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
+                  <a href="https://florida-biodiversity-ner-bsrivaishnavi.streamlit.app" target="_blank" class="btn btn-primary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">Live Demo</a>
+                  <a href="https://github.com/BSriVaishnavi/Florida-Biodiversity-NER" target="_blank" class="btn btn-secondary" style="min-height:36px; padding:0.5rem 1rem; font-size:0.85rem;">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- MORE PROJECTS -->
+          <div class="more-projects-toggle reveal">
+            <button class="more-projects-btn" id="moreProjectsBtn" aria-expanded="false">
+              <span>More Projects</span>
               <span class="expand-icon">↓</span>
             </button>
           </div>
-          <div class="card-details">
-            <ul>
-              <li>Implemented project-management features for team workflows</li>
-              <li>Worked in an agile Git-based workflow development process</li>
-              <li>Focused on backend reliability and smooth collaboration across users</li>
-            </ul>
-          </div>
-        </article>
 
-        <article class="project-card glass expandable-card" data-category="ml" data-expanded="false">
-          <div class="card-preview">
-            <div class="project-top">
-              <span class="project-tag">NLP</span>
-              <span class="project-date">Aug–Dec 2024</span>
+          <div class="more-projects-drawer" id="moreProjectsDrawer">
+            <div class="projects-grid" style="margin-top: 1.5rem;">
+
+              <article class="project-card glass expandable-card" data-category="web" data-expanded="false">
+                <div class="card-preview">
+                  <div class="project-top">
+                    <span class="project-tag">Software Engineering</span>
+                    <span class="project-date">Jan–Apr 2025</span>
+                  </div>
+                  <h3>The Grid – Collaborative Platform</h3>
+                  <p class="preview-text">Backend services, authentication workflows, and REST APIs using Go, GoSwagger, and SQL for a multi-user collaboration platform.</p>
+                  <button class="expand-btn" aria-label="View project details">
+                    <span class="expand-label">Details</span>
+                    <span class="expand-icon">↓</span>
+                  </button>
+                </div>
+                <div class="card-details">
+                  <ul>
+                    <li>Implemented project-management features for team workflows</li>
+                    <li>Worked in an agile Git-based workflow development process</li>
+                    <li>Focused on backend reliability and smooth collaboration across users</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="project-card glass expandable-card" data-category="ml" data-expanded="false">
+                <div class="card-preview">
+                  <div class="project-top">
+                    <span class="project-tag">NLP</span>
+                    <span class="project-date">Aug–Dec 2024</span>
+                  </div>
+                  <h3>RecipeGen – Recipe Generation</h3>
+                  <p class="preview-text">Transformer-based text generation model that creates step-by-step recipes from ingredient lists.</p>
+                  <button class="expand-btn" aria-label="View project details">
+                    <span class="expand-label">Details</span>
+                    <span class="expand-icon">↓</span>
+                  </button>
+                </div>
+                <div class="card-details">
+                  <ul>
+                    <li>Used beam search with length penalties for more coherent and realistic recipes</li>
+                    <li>Achieved a BLEU-4 score of 0.28</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="project-card glass expandable-card" data-category="ml" data-expanded="false">
+                <div class="card-preview">
+                  <div class="project-top">
+                    <span class="project-tag">Computer Vision</span>
+                    <span class="project-date">Jan–Jun 2024</span>
+                  </div>
+                  <h3>Skin Lesion Classification</h3>
+                  <p class="preview-text">CNN models using ResNet50 and VGG16 transfer learning to classify dermoscopic images, supporting early detection.</p>
+                  <button class="expand-btn" aria-label="View project details">
+                    <span class="expand-label">Details</span>
+                    <span class="expand-icon">↓</span>
+                  </button>
+                </div>
+                <div class="card-details">
+                  <ul>
+                    <li>Applied data augmentation and class balancing to improve robustness</li>
+                    <li>Achieved 81.7% test accuracy and a 0.76 macro F1-score</li>
+                  </ul>
+                </div>
+              </article>
+
             </div>
-            <h3>RecipeGen – Recipe Generation</h3>
-            <p class="preview-text">Transformer-based text generation model that creates step-by-step recipes from ingredient lists.</p>
-            <button class="expand-btn" aria-label="View project details">
-              <span class="expand-label">Details</span>
-              <span class="expand-icon">↓</span>
-            </button>
           </div>
-          <div class="card-details">
-            <ul>
-              <li>Used beam search with length penalties for more coherent and realistic recipes</li>
-              <li>Achieved a BLEU-4 score of 0.28</li>
-            </ul>
-          </div>
-        </article>
 
-        <article class="project-card glass expandable-card" data-category="ml" data-expanded="false">
-          <div class="card-preview">
-            <div class="project-top">
-              <span class="project-tag">Computer Vision</span>
-              <span class="project-date">Jan–Jun 2024</span>
-            </div>
-            <h3>Skin Lesion Classification</h3>
-            <p class="preview-text">CNN models using ResNet50 and VGG16 transfer learning to classify dermoscopic images, supporting early detection.</p>
-            <button class="expand-btn" aria-label="View project details">
-              <span class="expand-label">Details</span>
-              <span class="expand-icon">↓</span>
-            </button>
-          </div>
-          <div class="card-details">
-            <ul>
-              <li>Applied data augmentation and class balancing to improve robustness</li>
-              <li>Achieved 81.7% test accuracy and a 0.76 macro F1-score</li>
-            </ul>
-          </div>
-        </article>
-
-      </div>
-    </div>
-
-  </div>
-</section>
+        </div>
+      </section>
 
       <!-- SKILLS -->
       <section class="section" id="skills">
@@ -1168,30 +1196,21 @@ filterButtons.forEach((button) => {
   });
 });
 
-// Expandable cards
+// Expandable cards (each button restores its own original label)
 document.querySelectorAll('.expandable-card').forEach((card) => {
   const btn = card.querySelector('.expand-btn');
   if (!btn) return;
+
+  const label = btn.querySelector('.expand-label');
+  const originalLabel = label ? label.textContent : '';
 
   btn.addEventListener('click', (e) => {
     e.stopPropagation();
     const isExpanded = card.dataset.expanded === 'true';
     card.dataset.expanded = String(!isExpanded);
-
-    const label = btn.querySelector('.expand-label');
-    if (label) {
-      label.textContent = isExpanded ? getCollapseLabel(card) : 'Collapse';
-    }
+    if (label) label.textContent = isExpanded ? originalLabel : 'Collapse';
   });
 });
-
-function getCollapseLabel(card) {
-  if (card.classList.contains('project-card')) return 'Details';
-  if (card.classList.contains('skill-panel')) return 'See all';
-  if (card.classList.contains('education-card')) return 'More details';
-  if (card.classList.contains('coursework-card')) return 'See all courses';
-  return 'Read more';
-}
 
 // Intersection observer for reveal animations
 const revealObserver = new IntersectionObserver(
@@ -1249,6 +1268,7 @@ const statsObserver = new IntersectionObserver(
 
 document.querySelectorAll('.stat-number').forEach((n) => statsObserver.observe(n));
 
+// More projects drawer
 const moreBtn = document.getElementById('moreProjectsBtn');
 const moreDrawer = document.getElementById('moreProjectsDrawer');
 
